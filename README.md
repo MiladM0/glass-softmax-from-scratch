@@ -1,6 +1,5 @@
 # Machine Learning
-Here's The Answers to Machine learning Course Exercises from university.
-# Softmax & Logistic Regression from Scratch (NumPy)
+Softmax and logistic regression implemented from scratch with NumPy, compared with scikit-learn# Softmax & Logistic Regression from Scratch (NumPy)
 
 Implementation of **multiclass softmax regression** and **binary logistic regression** from scratch using NumPy, compared against scikit-learn's `LogisticRegression`.
 
